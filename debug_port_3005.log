@@ -1,0 +1,59 @@
+
+> dwaparyug@0.1.0 dev
+> next dev -p 3005
+
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3005
+   - Network:      http://192.168.29.230:3005
+   - Environments: .env
+   - Experiments (use with caution):
+     ✓ optimizeCss
+     · optimizePackageImports
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ✓ Compiled /middleware in 335ms (213 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 2.6s (1830 modules)
+Rendering HeaderSection from FIX ATTEMPT 3
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 4000ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /api/auth/[...nextauth] in 1964ms (1020 modules)
+ ✓ Compiled in 1699ms (828 modules)
+ GET /favicon.ico 200 in 4261ms
+ GET /favicon.ico 200 in 5523ms
+✅ DATABASE_URL is present: postgresql://ne...
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+⚠️ Slow query (1344ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1282ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 6642ms
+⚠️ Slow query (1358ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1460ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 6715ms
+⚠️ Slow query (1432ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 6720ms
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 7982ms

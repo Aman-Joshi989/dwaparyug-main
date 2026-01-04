@@ -1,0 +1,220 @@
+
+> dwaparyug@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.29.230:3000
+   - Environments: .env
+   - Experiments (use with caution):
+     ✓ optimizeCss
+     · optimizePackageImports
+
+ ✓ Starting...
+ ✓ Ready in 6s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 829ms (213 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 11.7s (1879 modules)
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+React does not recognize the `whileHover` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `whilehover` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+React does not recognize the `whileTap` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `whiletap` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+ GET / 200 in 12598ms
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 704ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 4s (2199 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+ GET / 200 in 314ms
+ GET / 200 in 129ms
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+⚠️ Slow query (1181ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1184ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 6005ms
+⚠️ Slow query (1203ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1275ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 6079ms
+⚠️ Slow query (1271ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 6083ms
+ GET /api/campaign-categories 200 in 132ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 159ms
+ GET /api/campaign-categories 200 in 155ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 278ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 129ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 130ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 151ms
+ GET /api/campaign-categories 200 in 201ms
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 6592ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 138ms
+ GET /api/auth/session 200 in 94ms
+ GET /api/auth/session 200 in 47ms
+ GET /api/auth/session 200 in 50ms
+ GET /api/auth/session 200 in 47ms
+ GET /api/auth/session 200 in 59ms
+✅ DATABASE_URL is present: postgresql://ne...
+ GET /api/auth/session 200 in 57ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 828ms (2204 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+ GET /default.jpg 404 in 2008ms
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 246ms
+ GET /default.jpg 404 in 137ms
+ GET /api/auth/session 200 in 145ms
+ GET /api/auth/session 200 in 75ms
+✅ DATABASE_URL is present: postgresql://ne...
+ ○ Compiling /auth/login ...
+ ✓ Compiled /auth/login in 20.7s (2093 modules)
+ GET /auth/login 200 in 22725ms
+ GET /auth/login 200 in 213ms
+ GET /auth/login 200 in 213ms
+ GET / 200 in 289ms
+ GET /auth/login 200 in 143ms
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 1037ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 4.3s (1199 modules)
+ ✓ Compiled (1502 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 11917ms
+✅ DATABASE_URL is present: postgresql://ne...
+✅ Database connection established
+✅ Database connection established
+Error fetching campaigns: Error: Connection terminated due to connection timeout
+    at async executeQuery (lib\database.ts:62:18)
+    at async SelectQuery (lib\database.ts:117:18)
+    at async GET (app\api\campaigns\route.ts:88:35)
+  60 | ): Promise<QueryResult<T>> {
+  61 |   const startTime = Date.now();
+> 62 |   const client = await pool.connect();
+     |                  ^
+  63 |
+  64 |   try {
+  65 |     const result = await client.query<T>({ text: query, values: params }); {
+  [cause]: [Error: Connection terminated unexpectedly]
+}
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 500 in 23016ms
+Error fetching campaigns: Error: Connection terminated due to connection timeout
+    at async executeQuery (lib\database.ts:62:18)
+    at async SelectQuery (lib\database.ts:117:18)
+    at async GET (app\api\campaigns\route.ts:88:35)
+  60 | ): Promise<QueryResult<T>> {
+  61 |   const startTime = Date.now();
+> 62 |   const client = await pool.connect();
+     |                  ^
+  63 |
+  64 |   try {
+  65 |     const result = await client.query<T>({ text: query, values: params }); {
+  [cause]: [Error: Connection terminated unexpectedly]
+}
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 500 in 23222ms
+⚠️ Slow query (11365ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 23242ms
+⚠️ Slow query (11407ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+ GET /api/auth/session 200 in 11251ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 642ms
+ GET /api/campaign-categories 200 in 892ms
+ GET /api/auth/session 200 in 698ms
+ GET /api/auth/session 200 in 372ms
+✅ Database connection established
+⚠️ Slow query (1027ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 1841ms
+✅ DATABASE_URL is present: postgresql://ne...
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 9285ms
+ GET /api/auth/session 200 in 1674ms
+ GET /api/auth/session 200 in 191ms
+✅ Database connection established
+✅ Database connection established
+ GET /api/auth/session 200 in 168ms
+⚠️ Slow query (1436ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+✅ Database connection established
+⚠️ Slow query (1550ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 2380ms
+✅ Database connection established
+✅ Database connection established
+⚠️ Slow query (927ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/auth/session 200 in 213ms
+⚠️ Slow query (1020ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 2548ms
+⚠️ Slow query (1013ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 2562ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 467ms
+ GET /api/campaign-categories 200 in 1144ms
+✅ DATABASE_URL is present: postgresql://ne...
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 1541ms
+ GET /api/auth/session 200 in 1489ms
+ GET /api/auth/session 200 in 1089ms
+✅ DATABASE_URL is present: postgresql://ne...
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 2194ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 562ms
+ GET /api/auth/session 200 in 675ms
+ GET /api/campaign-categories 200 in 789ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 883ms
+ GET /api/auth/session 200 in 133ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 341ms
+ GET /api/campaign-categories 200 in 193ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 304ms
+ GET /api/auth/session 200 in 217ms
+ GET /api/auth/session 200 in 222ms
+✅ DATABASE_URL is present: postgresql://ne...
+Terminate batch job (Y/N)? [?25h
+
+^C

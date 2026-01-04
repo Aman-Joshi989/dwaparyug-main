@@ -1,0 +1,195 @@
+
+> dwaparyug@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.29.230:3000
+   - Environments: .env
+   - Experiments (use with caution):
+     ✓ optimizeCss
+     · optimizePackageImports
+
+ ✓ Starting...
+ ✓ Ready in 3.6s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 591ms (213 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 4.7s (1856 modules)
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 6146ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 4.6s (2199 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+⚠️ Slow query (4253ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (4260ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+⚠️ Slow query (4227ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 9707ms
+⚠️ Slow query (4303ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 9718ms
+⚠️ Slow query (4294ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 9779ms
+ GET /api/campaign-categories 200 in 152ms
+ GET /api/auth/session 200 in 10034ms
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET / 200 in 3905ms
+ POST /api/auth/_log 200 in 278ms
+ POST /api/auth/_log 200 in 350ms
+ GET /api/auth/session 200 in 220ms
+✅ DATABASE_URL is present: postgresql://ne...
+ GET /api/auth/session 200 in 120ms
+ GET /api/campaign-categories 200 in 226ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 280ms
+ GET /api/auth/session 200 in 67ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 334ms
+ GET /api/campaign-categories 200 in 265ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 264ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 189ms
+ GET /api/auth/session 200 in 77ms
+✅ DATABASE_URL is present: postgresql://ne...
+ ✓ Compiled in 19.2s (1871 modules)
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 7703ms
+ ○ Compiling /api/campaigns ...
+ ✓ Compiled /api/auth/[...nextauth] in 1976ms (1047 modules)
+ ✓ Compiled (1358 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 10695ms
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET /api/auth/session 200 in 3484ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 14635ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 14776ms
+ GET /api/campaign-categories 200 in 14760ms
+ GET / 200 in 7481ms
+✅ Database connection established
+✅ DATABASE_URL is present: postgresql://ne...
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+⚠️ Slow query (5036ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (5017ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+⚠️ Slow query (5082ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (5183ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+⚠️ Slow query (5182ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ POST /api/auth/_log 200 in 304ms
+✅ DATABASE_URL is present: postgresql://ne...
+ GET /api/campaign-categories 200 in 304ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 329ms
+ GET /api/auth/session 200 in 161ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 363ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 239ms
+ GET /api/campaign-categories 200 in 153ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 212ms
+ GET /api/auth/session 200 in 146ms
+✅ DATABASE_URL is present: postgresql://ne...
+ ✓ Compiled in 5s (1871 modules)
+ GET / 200 in 975ms
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 537ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 3.2s (1047 modules)
+ ✓ Compiled (1358 modules)
+✅ DATABASE_URL is present: postgresql://ne...
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][DEBUG_ENABLED] 
+https://next-auth.js.org/warnings#debug_enabled
+ GET /api/auth/session 200 in 9850ms
+ GET /api/auth/session 200 in 548ms
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+✅ Database connection established
+ GET /api/auth/session 200 in 328ms
+⚠️ Slow query (1204ms): SELECT id, name, description, is_active FROM campaign_categories WHERE is_active = true ORDER BY nam
+ GET /api/campaign-categories 200 in 11118ms
+⚠️ Slow query (1251ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1261ms): 
+      SELECT COUNT(c.id) as total
+      FROM campaigns c
+      LEFT JOIN campaign_categories cc ON 
+⚠️ Slow query (1369ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 11230ms
+⚠️ Slow query (1354ms): 
+      SELECT 
+        c.*,
+        cc.name as category_name,
+        u1.full_name as created_by_nam
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 11261ms
+ GET /api/campaign-categories 200 in 1586ms
+ GET /api/auth/session 200 in 2001ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 2671ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 2761ms
+✅ DATABASE_URL is present: postgresql://ne...
+Rendering HeaderSection from MODIFIED FILE
+session.user?.role?.toLowerCase undefined
+ GET / 200 in 2219ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 483ms
+ GET /api/campaign-categories 200 in 701ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 803ms
+ GET /api/auth/session 200 in 884ms
+ GET /api/campaigns?page=1&pageSize=20&sortBy=c.sequence&sortOrder=ASC&is_featured=1 200 in 749ms
+ GET /api/campaign-categories 200 in 513ms
+ GET /api/campaigns?page=1&pageSize=8&status=Active&sortBy=c.sequence&sortOrder=ASC 200 in 577ms
+ GET /api/auth/session 200 in 509ms
+ GET /api/auth/session 200 in 187ms
+ GET /api/auth/session 200 in 291ms
+ GET /api/auth/session 200 in 316ms
+ GET /api/auth/session 200 in 144ms
+✅ DATABASE_URL is present: postgresql://ne...

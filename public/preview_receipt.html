@@ -1,0 +1,92 @@
+
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <meta charset="utf-8">
+        <title>PDF Receipt Preview</title>
+        <style>
+          * { margin: 0; padding: 0; box-sizing: border-box; }
+          body { font-family: Arial, sans-serif; font-size: 12px; line-height: 1.5; color: #333; padding: 20px; max-width: 800px; margin: 0 auto; border: 1px solid #ccc; }
+          .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #667eea; padding-bottom: 20px; }
+          .header h1 { font-size: 28px; color: #667eea; margin-bottom: 15px; font-weight: bold; }
+          .org-details { font-size: 11px; color: #666; line-height: 1.8; }
+          .receipt-box { border: 2px solid #333; padding: 20px; margin: 25px 0; background-color: #f9f9f9; }
+          .receipt-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #ddd; }
+          .receipt-row:last-child { border-bottom: none; }
+          .receipt-label { font-weight: bold; color: #555; width: 40%; }
+          .receipt-value { color: #333; width: 60%; text-align: right; }
+          .section-title { font-size: 16px; font-weight: bold; color: #667eea; margin: 25px 0 15px 0; padding-bottom: 8px; border-bottom: 2px solid #667eea; }
+          .info-row { display: flex; padding: 8px 0; }
+          .info-label { font-weight: bold; width: 30%; color: #555; }
+          .info-value { width: 70%; color: #333; }
+          .items-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+          .items-table thead { background-color: #667eea; color: white; }
+          .items-table th, .items-table td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+          .items-table th { font-weight: bold; }
+          .items-table tbody tr:nth-child(even) { background-color: #f9f9f9; }
+          .items-table .text-right { text-align: right; }
+          .items-table .text-center { text-align: center; }
+          .amount-box { float: right; width: 350px; border: 2px solid #667eea; padding: 20px; margin: 25px 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+          .amount-row { display: flex; justify-content: space-between; padding: 8px 0; }
+          .amount-row.total { border-top: 2px solid rgba(255,255,255,0.5); margin-top: 10px; padding-top: 15px; font-size: 16px; font-weight: bold; }
+          .amount-label { font-size: 14px; }
+          .amount-value { font-size: 14px; text-align: right; }
+          .amount-row.total .amount-value { font-size: 20px; }
+          .clearfix::after { content: ""; display: table; clear: both; }
+          .additional-details { margin: 25px 0; padding: 20px; background-color: #f9f9f9; border-left: 4px solid #667eea; }
+          .detail-item { margin-bottom: 15px; }
+          .detail-label { font-weight: bold; color: #555; margin-bottom: 5px; }
+          .detail-value { color: #333; margin-left: 20px; }
+          .tax-info { background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 25px 0; }
+          .footer { margin-top: 50px; padding-top: 20px; border-top: 2px solid #ddd; text-align: center; font-size: 10px; color: #666; }
+        </style>
+      </head>
+      <body>
+        <div class="header">
+          <h1>DONATION RECEIPT</h1>
+          <div class="org-details">
+            <strong>Dwaparyug Foundation</strong><br>
+            123, Sevva Marg, New Delhi<br>
+            Email: contact@dwaparyug.org | Phone: +91 98765 43210<br>
+            Website: www.dwaparyug.org
+          </div>
+        </div>
+
+        <div class="receipt-box">
+          <div class="receipt-row"><div class="receipt-label">Receipt Number:</div><div class="receipt-value">DON-1001</div></div>
+          <div class="receipt-row"><div class="receipt-label">Date:</div><div class="receipt-value">30/12/2025</div></div>
+          <div class="receipt-row"><div class="receipt-label">Payment ID:</div><div class="receipt-value">pay_H4x89sk3jL9</div></div>
+          <div class="receipt-row"><div class="receipt-label">Donation Type:</div><div class="receipt-value">product_based</div></div>
+          <div class="receipt-row"><div class="receipt-label">80G Reg No:</div><div class="receipt-value">AAATE1234F</div></div>
+        </div>
+
+        <div class="section-title">Donor Information</div>
+        <div class="info-row"><div class="info-label">Name:</div><div class="info-value">Rahul Sharma</div></div>
+        <div class="info-row"><div class="info-label">Email:</div><div class="info-value">donor@example.com</div></div>
+
+        <div class="section-title">Campaign Details</div>
+        <div class="info-row"><div class="info-label">Campaign:</div><div class="info-value">Education for All</div></div>
+
+        <div class="section-title">Donated Items</div>
+        <table class="items-table">
+          <thead><tr><th>Item</th><th class="text-center">Quantity</th><th class="text-right">Price</th><th class="text-right">Total</th></tr></thead>
+          <tbody>
+            <tr><td>School Kit</td><td class="text-center">2</td><td class="text-right">₹1500</td><td class="text-right">₹3000</td></tr><tr><td>Books</td><td class="text-center">5</td><td class="text-right">₹400</td><td class="text-right">₹2000</td></tr>
+          </tbody>
+        </table>
+
+        <div class="clearfix">
+          <div class="amount-box">
+            <div class="amount-row"><div class="amount-label">Donation Amount:</div><div class="amount-value">₹5000</div></div>
+            <div class="amount-row"><div class="amount-label">Platform Tip:</div><div class="amount-value">₹250</div></div>
+            <div class="amount-row total"><div class="amount-label">Total Amount:</div><div class="amount-value">₹5250</div></div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <p><strong>Thank you for your generous donation!</strong></p>
+          <p>Generated on 30/12/2025, 12:33:11 am</p>
+        </div>
+      </body>
+      </html>
+  
